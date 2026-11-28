@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="216" height="13" viewBox="0 0 216 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Track" clip-path="url(#clip0_0_25)">
+<path id="Full" d="M0 7C0 5.34315 1.34315 4 3 4H213C214.657 4 216 5.34315 216 7V7C216 8.65685 214.657 10 213 10H3C1.34315 10 0 8.65685 0 7V7Z" fill="#282828"/>
+<path id="Step one" d="M0 7C0 5.34315 1.34315 4 3 4H166C167.657 4 169 5.34315 169 7V7C169 8.65685 167.657 10 166 10H3C1.34314 10 0 8.65685 0 7V7Z" fill="#962DFF"/>
+<circle id="Mark one" cx="168.5" cy="6.5" r="5.5" fill="white" stroke-width="2" stroke="#962DFF"/>
+<circle id="Mark two" cx="209.5" cy="6.5" r="5.5" fill="white" stroke-width="2" stroke="#282828"/>
+</g>
+<defs>
+<clipPath id="clip0_0_25">
+<rect width="216" height="13" fill="white"/>
+</clipPath>
+</defs>
+</svg>
